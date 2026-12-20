@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GOON NETWORK — Patreon &amp; Hubs</title>
+  <style>
+    :root {
+      --bg: #0b0b10;
+      --card: #12121a;
+      --line: rgba(168, 85, 247, 0.28);
+      --text: #f4f4f8;
+      --muted: #a1a1b5;
+      --accent: #A855F7;
+      --tip-bg: rgba(245, 158, 11, 0.12);
+      --tip-line: rgba(245, 158, 11, 0.45);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      background: radial-gradient(circle at top, rgba(168, 85, 247, 0.2), transparent 50%), var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.55;
+    }
+    .shell { width: 100%; max-width: 460px; display: grid; gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px 20px;
+      display: grid;
+      gap: 14px;
+    }
+    .pill {
+      justify-self: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #e9d5ff;
+      background: rgba(168, 85, 247, 0.16);
+      border: 1px solid var(--line);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    h1 { text-align: center; font-size: 26px; line-height: 1.2; }
+    .copy { text-align: center; font-size: 14px; color: var(--muted); }
+    .copy strong { color: var(--text); font-weight: 600; }
+    .tip {
+      font-size: 13px;
+      color: #fde68a;
+      background: var(--tip-bg);
+      border: 1px solid var(--tip-line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .actions { display: grid; gap: 10px; }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+    }
+    .btn.primary {
+      background: #f4f4f8;
+      color: #0b0b10;
+      border-color: #f4f4f8;
+      font-weight: 700;
+    }
+    .site-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 12px;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 0 4px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="card">
+      <div class="pill">✦ GOON NETWORK PATREON</div>
+      <h1>VIP Memberships &amp; Permanent Promos</h1>
+
+      <p class="copy">
+        <strong>GOONIVERSE</strong> (Monthly): Supporter ($2), VIP Member ($7), VIP Plus ($12) with auto-synced roles.<br />
+        <strong>GOON CITY</strong> (One-Time Permanent): Server Promotion ($10) &amp; Seller Promotion ($20) — verify via ticket after payment.
+      </p>
+
+      <div class="tip">
+        <strong>Tip:</strong> Use a web browser on Patreon to avoid extra app-store fees, and link Discord first for GOONIVERSE sync.
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener">Open GOON NETWORK Patreon ↗</a>
+        <a class="btn" href="https://discord.com/channels/1511254964327026759/1555160229275246693" target="_blank" rel="noopener">Open GOONIVERSE Channel</a>
+        <a class="btn" href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener">Open Promo Ticket in GOON CITY</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>© 2026 GOON NETWORK. Adults 18+ only.</div>
+      <div class="footer-links">
+        <a href="https://discord.com/channels/1511254964327026759/1555160229275246693">GOONIVERSE</a>
+        <span>•</span>
+        <a href="https://discord.com/channels/1552374901938065518/1559822465600061494">GOON CITY</a>
+        <span>•</span>
+        <a href="https://x.com/goonnetcg" target="_blank" rel="noopener">X (@goonnetcg)</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
