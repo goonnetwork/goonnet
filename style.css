@@ -373,9 +373,31 @@ a {
   font-size: 19px;
 }
 
-.membership-grid {
+.tier-group {
+  margin-bottom: 34px;
+}
+
+.tier-group:last-child {
+  margin-bottom: 0;
+}
+
+.tier-group-title {
+  color: #c084fc;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.membership-row-3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.membership-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -562,7 +584,7 @@ a {
     display: none;
   }
 
-  .community-grid, .social-grid, .membership-grid {
+  .community-grid, .social-grid, .membership-row-3, .membership-row-2 {
     grid-template-columns: 1fr;
   }
 
