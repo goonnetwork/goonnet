@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GOON NETWORK — GOONIVERSE &amp; Goon City (18+)</title>
+  <title>GOON NETWORK PREMIUM — GOONIVERSE &amp; Goon City (18+)</title>
+  <meta name="description" content="GOON NETWORK PREMIUM: Auto-sync Patreon tiers for GOONIVERSE and manual ticket-verified promotions on Goon City." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GOON NETWORK PREMIUM" />
+  <meta property="og:description" content="GOONIVERSE (18+) auto-sync memberships &amp; Goon City manual ticket promotions." />
+  <meta property="og:image" content="https://nichartark98-cell.github.io/goon-network-site/logo.png" />
   <link rel="icon" type="image/png" href="./logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,7 +36,7 @@
     .hero-glow {
       background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.18), rgba(20, 17, 24, 0) 65%);
     }
-    .btn-primary {
+    .btn-all {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -41,28 +46,26 @@
       font-size: 0.875rem;
       font-weight: 600;
       color: #ffffff;
-      transition: background-color 0.2s ease, border-color 0.2s ease;
-      box-shadow: 0 0 32px -6px rgba(168, 85, 247, 0.45);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+      box-shadow: 0 0 28px -8px rgba(168, 85, 247, 0.5);
     }
-    .btn-primary:hover {
+    .btn-all:hover {
       background-color: #9333EA;
     }
-    .btn-secondary {
+    .nav-pill {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border-radius: 0.75rem;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      background-color: #1A1621;
-      padding: 0.75rem 1.25rem;
-      font-size: 0.875rem;
+      border-radius: 9999px;
+      background-color: #A855F7;
+      padding: 0.375rem 0.875rem;
+      font-size: 0.75rem;
       font-weight: 600;
-      color: #f1f5f9;
-      transition: background-color 0.2s ease, border-color 0.2s ease;
+      color: #ffffff;
+      transition: background-color 0.2s ease;
     }
-    .btn-secondary:hover {
-      border-color: #A855F7;
-      background-color: #231D2D;
+    .nav-pill:hover {
+      background-color: #9333EA;
     }
   </style>
 </head>
@@ -71,37 +74,46 @@
 
   <header class="sticky top-3 z-50 px-3 sm:px-6">
     <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 rounded-full border border-white/10 bg-obsidian-850/90 px-4 py-2.5 backdrop-blur-md shadow-nav">
-      <a href="#top" class="flex items-center gap-2.5 text-sm font-bold tracking-tight">
-        <img src="./logo.png" alt="GOON NETWORK logo" class="h-8 w-8 rounded-full object-cover ring-1 ring-accent/50" />
-        <span>GOON NETWORK</span>
+      <a href="#top" class="flex items-center gap-2 text-sm font-bold tracking-tight">
+        <span class="h-2.5 w-2.5 rounded-full bg-accent"></span>
+        <span>GOON NETWORK PREMIUM</span>
       </a>
-      <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-medium">
-        <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="rounded-full border border-white/10 px-3 py-1.5 text-slate-200 hover:border-accent transition">GOONIVERSE</a>
-        <a href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener noreferrer" class="rounded-full border border-white/10 px-3 py-1.5 text-slate-200 hover:border-accent transition">Goon City</a>
-        <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="rounded-full bg-accent px-3.5 py-1.5 font-semibold text-white hover:bg-accent-hover transition">X / Twitter</a>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="nav-pill">GOONIVERSE</a>
+        <a href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener noreferrer" class="nav-pill">Goon City</a>
+        <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="nav-pill">X / Twitter</a>
       </div>
     </nav>
   </header>
 
   <main id="top" class="mx-auto max-w-5xl px-4 pt-12 pb-20 sm:px-6">
     <section class="text-center">
-      <img src="./logo.png" alt="GOON NETWORK" class="mx-auto h-24 w-24 rounded-full object-cover ring-2 ring-accent/60 shadow-glow" />
+      <img
+        src="./logo.png"
+        alt="GOON NETWORK PREMIUM"
+        class="mx-auto h-28 w-28 rounded-full object-cover ring-2 ring-accent/70 shadow-glow"
+      />
       <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1 text-xs font-medium text-accent-light">
-        <span>GOON NETWORK</span>
+        <span>GOON NETWORK PREMIUM</span>
         <span>•</span>
         <span>18+ Unified Hub</span>
       </div>
       <h1 class="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight">
-        GOON NETWORK
+        GOON NETWORK PREMIUM
       </h1>
       <p class="mx-auto mt-3 max-w-2xl text-sm sm:text-base text-slate-300">
         One Patreon backbone for <strong class="text-white">GOONIVERSE</strong> auto-sync memberships and manual ticket-verified promotions on <strong class="text-white">Goon City</strong>.
       </p>
+
+      <div class="mx-auto mt-5 max-w-2xl rounded-2xl border border-accent/40 bg-accent/10 px-4 py-3 text-xs sm:text-sm text-accent-light">
+        <strong>Important:</strong> Pay karne se pehle apna Discord account <strong>Patreon</strong> se zaroor link karein, warna auto-sync roles delay ho sakte hain.
+      </div>
+
       <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
-        <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-primary">Patreon</a>
-        <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="btn-secondary">Join GOONIVERSE</a>
-        <a href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener noreferrer" class="btn-secondary">Join Goon City</a>
-        <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="btn-secondary">Follow on X</a>
+        <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-all">Patreon</a>
+        <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="btn-all">Join GOONIVERSE</a>
+        <a href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener noreferrer" class="btn-all">Join Goon City</a>
+        <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="btn-all">Follow on X</a>
       </div>
     </section>
 
@@ -112,8 +124,8 @@
           <h2 class="text-2xl font-bold">GOONIVERSE (18+)</h2>
         </div>
         <div class="flex flex-wrap gap-2">
-          <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="btn-secondary">Server Invite</a>
-          <a href="https://discord.com/channels/1511254964327026759/1555160229275246693" target="_blank" rel="noopener noreferrer" class="btn-primary">Channel Link</a>
+          <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="btn-all">Server Invite</a>
+          <a href="https://discord.com/channels/1511254964327026759/1555160229275246693" target="_blank" rel="noopener noreferrer" class="btn-all">Channel Link</a>
         </div>
       </div>
 
@@ -125,7 +137,7 @@
             <p class="mt-2 text-2xl font-extrabold text-accent-light">$2<span class="text-xs font-medium text-slate-400">/mo</span></p>
             <p class="mt-2 text-xs text-slate-400">Automatic Patreon role sync for core 18+ community access.</p>
           </div>
-          <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-primary mt-5 w-full">Get Supporter</a>
+          <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-all mt-5 w-full">Get Supporter</a>
         </article>
 
         <article class="flex flex-col justify-between rounded-2xl border border-accent/50 bg-obsidian-850 p-5 shadow-glow">
@@ -135,7 +147,7 @@
             <p class="mt-2 text-2xl font-extrabold text-accent-light">$7<span class="text-xs font-medium text-slate-400">/mo</span></p>
             <p class="mt-2 text-xs text-slate-400">Auto-synced VIP perks and priority server privileges.</p>
           </div>
-          <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-primary mt-5 w-full">Get VIP Member</a>
+          <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-all mt-5 w-full">Get VIP Member</a>
         </article>
 
         <article class="flex flex-col justify-between rounded-2xl border border-white/10 bg-obsidian-850 p-5">
@@ -145,7 +157,7 @@
             <p class="mt-2 text-2xl font-extrabold text-accent-light">$12<span class="text-xs font-medium text-slate-400">/mo</span></p>
             <p class="mt-2 text-xs text-slate-400">Top-tier auto-sync access with priority member support.</p>
           </div>
-          <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-primary mt-5 w-full">Get VIP Plus</a>
+          <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="btn-all mt-5 w-full">Get VIP Plus</a>
         </article>
       </div>
     </section>
@@ -157,8 +169,8 @@
           <h2 class="text-2xl font-bold">Goon City Promotions</h2>
         </div>
         <div class="flex flex-wrap gap-2">
-          <a href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener noreferrer" class="btn-secondary">Server Invite</a>
-          <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="btn-primary">Open Ticket</a>
+          <a href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener noreferrer" class="btn-all">Server Invite</a>
+          <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="btn-all">Channel Link</a>
         </div>
       </div>
 
@@ -170,7 +182,7 @@
             <p class="mt-2 text-2xl font-extrabold">$10</p>
             <p class="mt-2 text-xs text-slate-400">Verified manually via ticket for permanent server placement.</p>
           </div>
-          <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="btn-secondary mt-5 w-full">Claim Server Slot</a>
+          <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="btn-all mt-5 w-full">Claim Server Slot</a>
         </article>
 
         <article class="flex flex-col justify-between rounded-2xl border border-white/10 bg-obsidian-850 p-5">
@@ -180,14 +192,14 @@
             <p class="mt-2 text-2xl font-extrabold">$20</p>
             <p class="mt-2 text-xs text-slate-400">Dedicated seller placement after manual ticket verification.</p>
           </div>
-          <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="btn-secondary mt-5 w-full">Claim Seller Slot</a>
+          <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="btn-all mt-5 w-full">Claim Seller Slot</a>
         </article>
       </div>
     </section>
   </main>
 
   <footer class="border-t border-white/10 py-6 text-center text-xs text-slate-400">
-    GOON NETWORK • <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="text-accent-light hover:underline">@goonnetcg</a>
+    GOON NETWORK PREMIUM • <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="text-accent-light hover:underline">@goonnetcg</a>
   </footer>
 </body>
 </html>
