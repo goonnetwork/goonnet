@@ -373,7 +373,6 @@ a {
   font-size: 19px;
 }
 
-/* ===== NEW: MEMBERSHIP TIERS SECTION ===== */
 .membership-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -473,7 +472,6 @@ a {
   background: linear-gradient(110deg, #9333ea, #6d5dfc);
   box-shadow: 0 12px 30px rgba(168,85,247,.35);
 }
-/* ===== END MEMBERSHIP TIERS ===== */
 
 .updates-section {
   width: min(1080px, calc(100% - 40px));
